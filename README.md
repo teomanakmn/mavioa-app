@@ -38,6 +38,8 @@ When the same restricted app is linked to multiple active conditions, finishing 
 | Incomplete | Complete | Restricted |
 | Complete | Complete | Available |
 
+> Want to see a standalone Swift 6 implementation of this overlapping-rule model? See [`RewardPolicy`](https://github.com/teomanakmn/RewardPolicy) — an independent, dependency-free Swift package with Swift Testing (no private Mavioa source or Screen Time entitlements).
+
 ### 2. Extension sandbox isolation
 
 To avoid cross-process database corruption, `SwiftData` stays strictly inside the private app container (`groupContainer: .none`) and is never placed in an App Group. Instead, the planner evaluates reward rules and writes a lightweight, `flock`-synchronized, integrity-checked policy snapshot for the Screen Time extensions:
